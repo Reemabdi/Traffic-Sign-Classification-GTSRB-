@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Weights / Models
+*.pt
+*.pth
+weights/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node (إن وُجد)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Editors
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
